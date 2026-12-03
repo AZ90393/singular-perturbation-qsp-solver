@@ -12,7 +12,6 @@ An $O(1)$ vectorized analytical solver and interactive visualization tool modeli
 ## Repository Contents
 * `solver.py` — Standalone, vectorized analytical math engine.
 * `app.py` — Interactive Matplotlib dashboard with live parameter sliders and biological scenario presets.
-* `test_solver.py` — Verification & Validation (V&V) suite checking closed-form results against `scipy.optimize.brentq` to machine precision ($10^{-12}$).
 * `requirements.txt` — Python package dependencies (`numpy`, `matplotlib`).
 
 ## Quick Start
